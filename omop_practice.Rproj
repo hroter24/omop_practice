@@ -1,0 +1,16 @@
+Version: 1.0
+ProjectId: 7e81a275-da95-4d9a-b49c-665085193ef8
+
+RestoreWorkspace: Default
+SaveWorkspace: Default
+AlwaysSaveHistory: Default
+
+EnableCodeIndexing: Yes
+UseSpacesForTab: Yes
+NumSpacesForTab: 2
+Encoding: UTF-8
+
+RnwWeave: Sweave
+LaTeX: pdfLaTeX
+
+ProjectName: omop_practice

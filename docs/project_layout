@@ -1,0 +1,25 @@
+omop_practice_project/
+│
+├── data/
+│   ├── raw/                    # Original CSVs from the OMOP dataset
+│   └── processed/              # Any outputs you generate (e.g., cohort files, analysis results)
+│
+├── sql/
+│
+├── mappings/
+|         gender.csv  # a mapping for OMOP genders
+|
+├── notebooks/
+│
+├── R/
+│   ├── connect.R             # Connection to DB
+│   ├── load_data.R           # Loads data 
+|   └── utils/ 
+|             ├── tables.R          # creates dbplyr tables from OMOP tables
+|             ├── mapping.R         # takes all csv in mappings and adds them as tbl  
+│
+├── docs/
+|   |── project_layout        # Project Layout file for navigation
+│
+├── db/                       # where the duck db is stored
+|   
